@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08764f">
+<meta name="description" content="Ứng dụng trắc nghiệm Điều lệnh Công an nhân dân - Công an phường B'Lao">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<title>Trắc nghiệm Điều lệnh CAND - B'Lao</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+<header class="topbar">
+  <div class="brand">
+    <img src="assets/logo.png" alt="Logo Công an phường B'Lao">
+    <div><div class="unit">CÔNG AN PHƯỜNG B’LAO</div><div class="internal">LƯU HÀNH NỘI BỘ</div></div>
+  </div>
+  <button class="icon-btn" id="installBtn" hidden aria-label="Cài ứng dụng">＋ Cài app</button>
+</header>
+<main id="app">
+  <section class="hero" id="home">
+    <div class="eyebrow">CHƯƠNG TRÌNH ÔN LUYỆN</div>
+    <h1>TRẮC NGHIỆM<br><span>ĐIỀU LỆNH CAND</span></h1>
+    <p class="lead">Ôn tập kiến thức, kiểm tra mức độ nắm vững Điều lệnh Công an nhân dân.</p>
+    <div class="stats">
+      <div><strong>100</strong><small>Câu hỏi</small></div>
+      <div><strong>15</strong><small>Câu mỗi lượt</small></div>
+      <div><strong>15</strong><small>Điểm tối đa</small></div>
+    </div>
+    <button class="primary" id="startBtn">BẮT ĐẦU LÀM BÀI <span>→</span></button>
+    <div class="note">Mỗi lượt thi chọn ngẫu nhiên 15 câu. Mỗi câu trả lời đúng được 1 điểm.</div>
+    <div class="home-footer"><span class="dot"></span> Có thể thêm ứng dụng vào màn hình chính iPhone</div>
+  </section>
+  <section id="exam" hidden>
+    <div class="exam-head">
+      <button class="back-btn" id="exitBtn">← Thoát</button>
+      <div class="counter" id="counter">CÂU 1 / 15</div>
+      <div class="answered" id="answered">0/15 đã chọn</div>
+    </div>
+    <div class="progress"><div id="progressFill"></div></div>
+    <div class="question-card">
+      <div class="section-tag" id="sectionTag"></div>
+      <h2 id="questionText"></h2>
+      <div id="options" class="options"></div>
+    </div>
+    <div class="exam-actions">
+      <button class="secondary" id="prevBtn">Trước</button>
+      <button class="primary next" id="nextBtn">Tiếp theo →</button>
+      <button class="primary" id="submitBtn" hidden>NỘP BÀI</button>
+    </div>
+    <div class="jump" id="jump"></div>
+  </section>
+  <section id="result" hidden>
+    <div class="result-top">
+      <div class="eyebrow">KẾT QUẢ LUYỆN TẬP</div>
+      <h1>BẠN ĐÃ HOÀN THÀNH</h1>
+      <div class="score-ring"><div><strong id="score">0</strong><small>/15 điểm</small></div></div>
+      <p id="resultMessage"></p>
+      <div class="stats result-stats">
+        <div><strong id="correctCount">0</strong><small>Câu đúng</small></div>
+        <div><strong id="wrongCount">0</strong><small>Câu sai/chưa chọn</small></div>
+        <div><strong id="percent">0%</strong><small>Tỷ lệ đúng</small></div>
+      </div>
+      <button class="primary" id="retryBtn">LÀM LƯỢT MỚI ↻</button>
+      <button class="secondary full" id="homeBtn">Về trang chủ</button>
+    </div>
+    <div class="review-head"><h2>ĐỐI CHIẾU ĐÁP ÁN</h2><span>15 câu</span></div>
+    <div id="reviewList" class="review-list"></div>
+  </section>
+</main>
+<footer>TRẮC NGHIỆM ĐIỀU LỆNH CAND <span>•</span> CÔNG AN PHƯỜNG B’LAO</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
